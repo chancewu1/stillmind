@@ -213,16 +213,20 @@ struct BreathingTimerView: View {
             Spacer()
         }
         .onAppear {
+            UIApplication.shared.isIdleTimerDisabled = true
             startAmbientSound()
             startBreathing()
         }
         .onDisappear {
+            UIApplication.shared.isIdleTimerDisabled = false
             timer?.invalidate()
             audioPlayer?.stop()
         }
     }
 
     private func startAmbientSound() {
+        try? AVAudioSession.sharedInstance().setCategory(.playback, mode: .default)
+        try? AVAudioSession.sharedInstance().setActive(true)
         guard let url = Bundle.main.url(forResource: "15312", withExtension: "wav") else { return }
         audioPlayer = try? AVAudioPlayer(contentsOf: url)
         audioPlayer?.numberOfLoops = -1  // 无限循环

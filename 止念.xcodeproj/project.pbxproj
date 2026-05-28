@@ -10,9 +10,22 @@
 		AA28C2E32FC825D000709F27 /* 止念.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "止念.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		AA28C36D2FC8CCE100709F27 /* Exceptions for "止念" folder in "止念" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"---Info.plist",
+			);
+			target = AA28C2E22FC825D000709F27 /* 止念 */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		AA28C2E52FC825D000709F27 /* 止念 */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				AA28C36D2FC8CCE100709F27 /* Exceptions for "止念" folder in "止念" target */,
+			);
 			path = "止念";
 			sourceTree = "<group>";
 		};
@@ -253,9 +266,10 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = STK3J3QJJ4;
+				DEVELOPMENT_TEAM = C8C8GFLD7R;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "---Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "止念•观心";
 				INFOPLIST_KEY_NSUserNotificationsUsageDescription = "用于在你设定的时间提醒你进行正念呼吸练习。";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -268,7 +282,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.chriswu.--";
+				PRODUCT_BUNDLE_IDENTIFIER = com.chriswu.stillmind;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -287,9 +301,10 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = STK3J3QJJ4;
+				DEVELOPMENT_TEAM = C8C8GFLD7R;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "---Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = "止念•观心";
 				INFOPLIST_KEY_NSUserNotificationsUsageDescription = "用于在你设定的时间提醒你进行正念呼吸练习。";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -302,7 +317,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.chriswu.--";
+				PRODUCT_BUNDLE_IDENTIFIER = com.chriswu.stillmind;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
